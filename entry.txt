@@ -1,0 +1,4 @@
+Name: SHIFT CHANGE — the tower that forgets its floors every night.
+Hook: You're the night elevator operator in a 100-floor tower where every floor's layout, tenants, and hazards reshuffle at midnight, so no two shifts ever play the same.
+Core loop: In the first 30 seconds you pick up a passenger, read their floor request, and choose the fastest safe route — dodging stuck doors, power cuts, and impatient tenants before the bell rings.
+Why replay: Each run deals a new tower seed — new floor order, new passenger quirks, new breakdowns — plus a daily "cursed floor" modifier and a best-shift leaderboard that rewards riskier express routes.
